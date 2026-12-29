@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123c48">
+<title>Innisfail Cleaning | Cleaning Services in Innisfail QLD</title>
+<meta name="description" content="Innisfail Cleaning, located in East Innisfail, Queensland. Contact the team to discuss your cleaning requirements.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --navy:#123c48;
+ --deep:#0b2e39;
+ --teal:#159a9b;
+ --aqua:#a8e1dc;
+ --mint:#e6f5f1;
+ --ice:#f2f8f7;
+ --white:#fff;
+ --ink:#20383e;
+ --muted:#718187;
+ --line:#dce9e8;
+ --yellow:#e7c77e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:white;line-height:1.65}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+button{font:inherit;cursor:pointer}
+.container{width:min(1170px,90%);margin:auto}
+.topbar{background:var(--deep);color:#d8eeee;padding:9px 0;font-size:11px;letter-spacing:.6px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{color:white;font-weight:800}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-size:19px;font-weight:800;color:var(--navy);line-height:1.1}
+.brand-icon{width:43px;height:43px;background:var(--teal);color:white;border-radius:12px;display:grid;place-items:center;font-size:23px}
+.brand small{display:block;color:var(--teal);font-size:9px;letter-spacing:2px;margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:11px;font-weight:800;letter-spacing:.7px;color:#52666b}
+.navlinks a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 21px;border-radius:5px;font-size:11px;letter-spacing:.7px;font-weight:800;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--teal);color:white}
+.btn-primary:hover{background:var(--deep);transform:translateY(-2px)}
+.btn-outline{border-color:#ffffffad;color:white}
+.btn-outline:hover{background:white;color:var(--navy)}
+.btn-light{background:var(--mint);color:var(--navy)}
+.menu-btn{display:none;background:none;border:0;color:var(--navy);font-size:25px}
+.hero{position:relative;min-height:660px;background:var(--deep);color:white;display:flex;align-items:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,39,48,.94),rgba(8,39,48,.76) 47%,rgba(8,39,48,.12)),url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=2000&q=90') center/cover}
+.hero .container{position:relative;padding:90px 0}
+.hero-copy{max-width:700px}
+.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:800;color:var(--aqua);margin-bottom:22px}
+.hero h1{font-family:Manrope,sans-serif;font-size:clamp(43px,6.5vw,76px);line-height:1.07;letter-spacing:-2.5px;margin-bottom:23px}
+.hero h1 span{color:var(--aqua)}
+.hero p{max-width:550px;font-size:15px;color:#d6e6e8;line-height:1.95;margin-bottom:31px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:42px;padding-top:22px;border-top:1px solid #ffffff3b;font-size:11px;color:#dcebed}
+.hero-meta b{color:var(--aqua);margin-right:7px}
+.intro{padding:95px 0}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.intro-photo{position:relative;padding:0 28px 28px 0}
+.intro-photo img{height:480px;border-radius:7px}
+.intro-photo:after{content:"";position:absolute;right:0;bottom:0;width:55%;height:55%;border:8px solid white;z-index:-1;background:var(--aqua)}
+.label{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);font-weight:800;margin-bottom:14px}
+h2{font-family:Manrope,sans-serif;font-size:clamp(30px,4vw,45px);line-height:1.18;letter-spacing:-1.2px;color:var(--navy);margin-bottom:20px}
+.intro-copy p,.section-desc,.feature-copy p{font-size:14px;line-height:1.95;color:var(--muted)}
+.intro-copy p+p{margin-top:14px}
+.text-link{display:inline-block;color:var(--teal);font-size:12px;font-weight:800;margin-top:24px}
+.services{background:var(--ice);padding:90px 0}
+.section-heading{text-align:center;max-width:690px;margin:0 auto 45px}
+.section-desc{max-width:610px;margin:auto}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.service-card{background:white;border:1px solid var(--line);border-radius:7px;padding:29px 26px;transition:.3s}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 16px 35px #143b4812}
+.service-icon{width:49px;height:49px;background:var(--mint);border-radius:13px;display:grid;place-items:center;color:var(--teal);font-size:23px;margin-bottom:19px}
+.service-card h3{font-family:Manrope,sans-serif;color:var(--navy);font-size:17px;margin-bottom:10px}
+.service-card p{font-size:12px;color:var(--muted);line-height:1.85}
+.feature{padding:95px 0}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.feature-photo img{height:480px;border-radius:7px}
+.feature-copy p{margin-bottom:15px}
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}
+.feature-item{border-left:3px solid var(--aqua);padding-left:13px}
+.feature-item strong{display:block;font-size:13px;color:var(--navy)}
+.feature-item span{font-size:11px;color:var(--muted)}
+.gallery{padding:90px 0;background:#f5f8f7}
+.gallery-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:230px 230px;gap:13px}
+.gallery-grid img{height:100%;border-radius:6px;transition:.35s}
+.gallery-grid img:hover{filter:brightness(.88)}
+.gallery-grid img:first-child{grid-row:span 2}
+.gallery-grid img:last-child{grid-column:span 2}
+.gallery-note{text-align:center;color:#879493;font-size:10px;margin-top:15px}
+.benefits{padding:88px 0;background:var(--navy);color:white}
+.benefits h2{color:white}
+.benefits .section-desc{color:#d1e1e3}
+.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:45px}
+.benefit-item{border-top:1px solid #ffffff42;padding-top:19px}
+.benefit-item span{font-size:25px;color:var(--aqua)}
+.benefit-item h3{font-family:Manrope,sans-serif;font-size:15px;margin:10px 0}
+.benefit-item p{font-size:12px;line-height:1.8;color:#d0e0e2}
+.inspiration{padding:90px 0}
+.inspiration-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.inspiration-card{position:relative;height:350px;overflow:hidden;border-radius:6px;background:var(--deep)}
+.inspiration-card img{height:100%;transition:.5s}
+.inspiration-card:hover img{transform:scale(1.05)}
+.inspiration-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#092b38bd,transparent 70%)}
+.inspiration-card div{position:absolute;bottom:22px;left:22px;z-index:1;color:white}
+.inspiration-card h3{font-family:Manrope,sans-serif;font-size:18px}
+.inspiration-card p{font-size:11px;color:#dcebed}
+.quote{background:var(--mint);padding:72px 0;text-align:center}
+.quote-mark{font-family:Manrope,sans-serif;font-size:60px;color:var(--teal);line-height:1}
+.quote blockquote{max-width:780px;margin:auto;font-family:Manrope,sans-serif;font-size:clamp(23px,3vw,34px);line-height:1.45;color:var(--navy);font-weight:600}
+.quote p{margin-top:18px;font-size:10px;letter-spacing:2px;color:var(--teal);font-weight:800}
+.contact-banner{padding:60px 0;background:var(--teal);color:white}
+.contact-banner .container{display:flex;align-items:center;justify-content:space-between;gap:25px}
+.contact-banner h2{color:white;font-size:33px;margin:0 0 6px}
+.contact-banner p{font-size:13px;color:#e1f3f1}
+.contact{padding:95px 0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}
+.contact-copy>p{font-size:14px;color:var(--muted);line-height:1.9}
+.contact-item{display:flex;gap:14px;margin-top:23px;align-items:flex-start}
+.contact-icon{width:44px;height:44px;background:var(--mint);color:var(--teal);border-radius:10px;display:grid;place-items:center;flex-shrink:0;font-size:19px}
+.contact-item strong{display:block;color:var(--navy);font-size:12px}
+.contact-item span,.contact-item a{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.map{min-height:390px;border-radius:7px;overflow:hidden;background:var(--ice)}
+.map iframe{width:100%;height:100%;min-height:390px;border:0}
+.tech-promo{padding:85px 0;background:#e9f3f0}
+.promo-card{background:white;border:1px solid #d8e8e3;border-radius:9px;padding:45px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.promo-kicker{font-size:10px;letter-spacing:3px;color:var(--teal);font-weight:900;margin-bottom:14px}
+.promo-card h2{font-size:clamp(30px,4vw,42px)}
+.promo-card p{font-size:13px;color:var(--muted);line-height:1.9}
+.promo-benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.promo-benefits span{font-size:11px;color:#52666b}
+.promo-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.promo-actions .btn{font-size:10px;padding:13px}
+.price-card{background:var(--navy);color:white;padding:30px;border-radius:6px}
+.price-card small{color:var(--aqua);font-size:10px;letter-spacing:2px;font-weight:800}
+.price{font-family:Manrope,sans-serif;font-size:43px;font-weight:800;margin:8px 0}
+.price span{font-size:12px;font-weight:500}
+.price-card p{font-size:12px;color:#d4e2e4}
+.price-card .discount{color:#8fe0ba;font-weight:800;margin-top:12px}
+.price-card hr{border:0;border-top:1px solid #ffffff33;margin:22px 0}
+footer{background:#0c2933;color:#c5d8dc;padding:55px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px;padding-bottom:40px}
+footer h3{font-family:Manrope,sans-serif;color:white;font-size:15px;margin-bottom:15px}
+footer p,footer a{font-size:12px;color:#b8cbd0;line-height:2}
+footer a:hover{color:var(--aqua)}
+.footer-bottom{border-top:1px solid #ffffff25;padding-top:22px;text-align:center;font-size:11px;color:#a9bec5;line-height:1.9}
+.footer-bottom a{color:var(--aqua);font-weight:800}
+.whatsapp{position:fixed;right:22px;bottom:22px;width:55px;height:55px;border-radius:50%;background:#20b96b;color:white;display:grid;place-items:center;font-size:24px;z-index:60;box-shadow:0 7px 24px #0003}
+.popup{position:fixed;inset:0;background:#071e27dc;z-index:100;display:grid;place-items:center;padding:20px}
+.popup-box{width:min(470px,100%);background:white;padding:36px;border-radius:9px;text-align:center}
+.popup-logo{width:55px;height:55px;background:var(--teal);color:white;border-radius:13px;display:grid;place-items:center;margin:0 auto 20px;font-size:25px}
+.popup-box h2{font-size:27px;margin-bottom:12px}
+.popup-box p{font-size:12px;color:var(--muted);line-height:1.9;margin-bottom:17px}
+.popup-box .btn{width:100%;margin-bottom:9px}
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:80px;left:0;right:0;background:white;padding:25px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+ .navlinks.show{display:flex}
+ .menu-btn{display:block}
+ .nav>.btn{display:none}
+ .intro-grid,.feature-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .benefit-grid{grid-template-columns:repeat(2,1fr)}
+ .promo-card{grid-template-columns:1fr;padding:30px}
+ .inspiration-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:580px){
+ .topbar .container{justify-content:center;text-align:center}
+ .hero{min-height:600px}
+ .hero h1{letter-spacing:-1.3px}
+ .intro,.services,.feature,.gallery,.benefits,.inspiration,.contact{padding:65px 0}
+ .service-grid,.inspiration-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:170px 170px 170px}
+ .gallery-grid img:first-child{grid-row:auto;grid-column:span 2}
+ .gallery-grid img:last-child{grid-column:span 2}
+ .benefit-grid{grid-template-columns:1fr 1fr;gap:20px}
+ .contact-banner .container{display:block}
+ .contact-banner .btn{margin-top:20px}
+ .feature-list,.promo-benefits{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr}
+ .promo-card{padding:22px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+ <div class="container">
+  <span>INNISFAIL CLEANING · EAST INNISFAIL, QUEENSLAND</span>
+  <span>Call us: <a href="tel:+61458704490">0458 704 490</a></span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a href="#home" class="brand">
+   <span class="brand-icon">✦</span>
+   <span>INNISFAIL CLEANING<small>CLEAN SPACES · FRESH FEELING</small></span>
+  </a>
+  <nav class="navlinks" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#services">SERVICES</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+  <a class="btn btn-primary" href="#contact">GET IN TOUCH ↗</a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-copy">
+   <div class="kicker">A fresh approach to clean spaces · Innisfail QLD</div>
+   <h1>Clean spaces.<br><span>Fresh beginnings.</span></h1>
+   <p>Welcome to Innisfail Cleaning. Connect with the local cleaning services business in East Innisfail to discuss your cleaning requirements and find out more.</p>
+   <div class="hero-actions">
+    <a class="btn btn-primary" href="tel:+61458704490">☎ CALL 0458 704 490</a>
+    <a class="btn btn-outline" href="#services">EXPLORE MORE ↓</a>
+   </div>
+   <div class="hero-meta">
+    <span><b>◆</b> East Innisfail</span>
+    <span><b>◆</b> Cleaning Services</span>
+    <span><b>◆</b> Local Enquiries</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="intro" id="about">
+ <div class="container intro-grid">
+  <div class="intro-photo">
+   <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=90"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1100&q=85'"
+    alt="Professional cleaning supplies and cleaning preparation">
+  </div>
+  <div class="intro-copy">
+   <div class="label">Welcome to Innisfail Cleaning</div>
+   <h2>A cleaner space can make a difference.</h2>
+   <p>Clean surroundings help create spaces that feel more comfortable, organised and welcoming. Regular cleaning is an important part of maintaining the places where we live and work.</p>
+   <p>Innisfail Cleaning is located at Mary Street in East Innisfail, Queensland. Whether you have a cleaning requirement or simply want to learn more, get in touch with the team.</p>
+   <p>Share your needs and discuss the available options directly with the business.</p>
+   <a href="#contact" class="text-link">CONTACT INNISFAIL CLEANING →</a>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-heading">
+   <div class="label">Cleaning services</div>
+   <h2>Spaces deserve a little care.</h2>
+   <p class="section-desc">Explore common cleaning requirements. Contact Innisfail Cleaning to confirm the services currently offered and discuss your particular needs.</p>
+  </div>
+  <div class="service-grid">
+   <article class="service-card">
+    <div class="service-icon">⌂</div>
+    <h3>Home Cleaning</h3>
+    <p>Discuss your household cleaning requirements and the type of assistance you are looking for.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">▤</div>
+    <h3>Office Cleaning</h3>
+    <p>Ask about cleaning requirements for workplaces and business environments.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">✧</div>
+    <h3>General Cleaning</h3>
+    <p>Get in touch to discuss general cleaning needs and the scope of your space.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">◈</div>
+    <h3>Deep Cleaning Enquiries</h3>
+    <p>Discuss more detailed cleaning requirements and ask about available options.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">▧</div>
+    <h3>Property Cleaning</h3>
+    <p>Talk through cleaning needs for your property and the areas that need attention.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">☼</div>
+    <h3>Custom Requirements</h3>
+    <p>Every space is different. Contact the team to explain your particular cleaning needs.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="feature">
+ <div class="container feature-grid">
+  <div class="feature-copy">
+   <div class="label">The value of a clean environment</div>
+   <h2>More than just a tidy space.</h2>
+   <p>A clean environment can help make everyday spaces more pleasant to use. From the home to the workplace, keeping areas clean and organised makes a positive difference.</p>
+   <p>Tell Innisfail Cleaning about your space, your priorities and what you would like help with.</p>
+   <div class="feature-list">
+    <div class="feature-item"><strong>Fresh Spaces</strong><span>A more welcoming environment.</span></div>
+    <div class="feature-item"><strong>Organisation</strong><span>Keep everyday areas in order.</span></div>
+    <div class="feature-item"><strong>Comfort</strong><span>Enjoy clean surroundings.</span></div>
+    <div class="feature-item"><strong>Convenience</strong><span>Discuss your cleaning needs.</span></div>
+   </div>
+   <a href="tel:+61458704490" class="btn btn-primary" style="margin-top:28px">CALL THE TEAM</a>
+  </div>
+  <div class="feature-photo">
+   <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1100&q=90"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85'"
+    alt="Bright and clean interior">
+  </div>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="container">
+  <div class="section-heading">
+   <div class="label">The clean space gallery</div>
+   <h2>A little inspiration for every space.</h2>
+   <p class="section-desc">Explore a collection of cleaning and interior inspiration. These photographs illustrate the kind of clean, fresh environments people enjoy.</p>
+  </div>
+  <div class="gallery-grid">
+   <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1100&q=90"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85'"
+    alt="Cleaning professional at work">
+   <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80'"
+    alt="Clean and bright living room">
+   <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80'"
+    alt="Fresh contemporary interior">
+   <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80'"
+    alt="Cleaning equipment and supplies">
+   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80'"
+    alt="Bright and organised home interior">
+  </div>
+  <p class="gallery-note">Illustrative stock photography. These are not verified photos of completed Innisfail Cleaning projects.</p>
+ </div>
+</section>
+
+<section class="benefits">
+ <div class="container">
+  <div class="section-heading">
+   <div class="label" style="color:var(--aqua)">A fresh perspective</div>
+   <h2>Make room for better spaces.</h2>
+   <p class="section-desc">A little attention to your surroundings can make everyday environments more comfortable and enjoyable.</p>
+  </div>
+  <div class="benefit-grid">
+   <div class="benefit-item"><span>01</span><h3>Comfort</h3><p>Enjoy a more welcoming and pleasant environment.</p></div>
+   <div class="benefit-item"><span>02</span><h3>Presentation</h3><p>Keep spaces looking neat and well cared for.</p></div>
+   <div class="benefit-item"><span>03</span><h3>Everyday Living</h3><p>Make your surroundings feel more organised.</p></div>
+   <div class="benefit-item"><span>04</span><h3>Peace of Mind</h3><p>Discuss your cleaning needs with a local business.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="inspiration">
+ <div class="container">
+  <div class="section-heading">
+   <div class="label">A closer look</div>
+   <h2>Fresh spaces, happy places.</h2>
+   <p class="section-desc">A few more visual ideas for creating clean and inviting environments.</p>
+  </div>
+  <div class="inspiration-grid">
+   <div class="inspiration-card">
+    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80'"
+     alt="Fresh and clean living space">
+    <div><h3>Beautiful Homes</h3><p>Enjoy a welcoming living environment.</p></div>
+   </div>
+   <div class="inspiration-card">
+    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80'"
+     alt="Organised interior">
+    <div><h3>Organised Spaces</h3><p>Keep your surroundings in order.</p></div>
+   </div>
+   <div class="inspiration-card">
+    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=85"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=900&q=80'"
+     alt="Cleaning tools and supplies">
+    <div><h3>Cleaning Care</h3><p>Give your space the attention it deserves.</p></div>
+   </div>
+  </div>
+  <p class="gallery-note">Illustrative stock photography.</p>
+ </div>
+</section>
+
+<section class="quote">
+ <div class="container">
+  <div class="quote-mark">“</div>
+  <blockquote>A clean space is a fresh start. Make your surroundings a place you enjoy.</blockquote>
+  <p>INNISFAIL CLEANING · EAST INNISFAIL</p>
+ </div>
+</section>
+
+<section class="contact-banner">
+ <div class="container">
+  <div>
+   <h2>Need help with your cleaning?</h2>
+   <p>Get in touch and discuss your requirements with Innisfail Cleaning.</p>
+  </div>
+  <a href="tel:+61458704490" class="btn btn-light">☎ CALL 0458 704 490</a>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container contact-grid">
+  <div class="contact-copy">
+   <div class="label">Contact Innisfail Cleaning</div>
+   <h2>Let's talk about your space.</h2>
+   <p>Have a cleaning requirement or want to find out more? Contact the team directly using the details below.</p>
+   <div class="contact-item">
+    <div class="contact-icon">⌖</div>
+    <div><strong>Address</strong><span>16 Mary St, East Innisfail QLD 4860, Australia</span></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">☎</div>
+    <div><strong>Phone</strong><a href="tel:+61458704490">0458 704 490</a></div>
+   </div>
+   <a href="https://www.google.com/maps/dir/?api=1&destination=-17.5286888,146.0383645" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:28px">GET DIRECTIONS ↗</a>
+  </div>
+  <div class="map">
+   <iframe title="Innisfail Cleaning location map" loading="lazy" src="https://www.google.com/maps?q=-17.5286888,146.0383645&output=embed"></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="tech-promo">
+ <div class="container">
+  <div class="promo-card">
+   <div>
+    <div class="promo-kicker">LOVE THIS WEBSITE?</div>
+    <h2>We Can Build A Similar Or Even Better Website For You.</h2>
+    <p>Give your cleaning business a professional online presence with your own domain and a website designed to bring your services to more customers.</p>
+    <div class="promo-benefits">
+     <span>✓ Your own custom domain</span>
+     <span>✓ Stronger brand identity</span>
+     <span>✓ 24/7 online availability</span>
+     <span>✓ Enquiry management</span>
+     <span>✓ Organic search visibility</span>
+     <span>✓ Mobile-friendly design</span>
+     <span>✓ Showcase your services</span>
+     <span>✓ Build customer confidence</span>
+    </div>
+    <div class="promo-actions">
+     <a class="btn btn-primary" href="https://wa.me/61342361236" target="_blank" rel="noopener">BUILD MY WEBSITE</a>
+     <a class="btn btn-light" href="https://technizen.com.au/pay299" target="_blank" rel="noopener">Get this template</a>
+     <a class="btn btn-light" href="https://technizen.com.au/promo" target="_blank" rel="noopener">Browse other templates</a>
+    </div>
+   </div>
+   <div class="price-card">
+    <small>WEBSITE PACKAGES</small>
+    <div class="price">A$299 <span>/ first year</span></div>
+    <p>Single page website starting at just A$299 for the first year.</p>
+    <p class="discount">Renewal 60% OFF</p>
+    <hr>
+    <p>Get your business online with a custom domain such as <strong>yourbusiness.com.au</strong>.</p>
+    <a href="https://technizen.com.au/promo" target="_blank" rel="noopener" style="display:inline-block;margin-top:20px;color:var(--aqua);font-size:12px;font-weight:800">EXPLORE TECHNIZEN →</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>Innisfail Cleaning</h3>
+    <p>Cleaning services in East Innisfail, Queensland. Contact the team to discuss your cleaning requirements.</p>
+   </div>
+   <div>
+    <h3>Quick Links</h3>
+    <p><a href="#about">About</a><br><a href="#services">Services</a><br><a href="#gallery">Gallery</a><br><a href="#contact">Contact</a></p>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <p>16 Mary St, East Innisfail QLD 4860<br><a href="tel:+61458704490">0458 704 490</a></p>
+   </div>
+  </div>
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+ </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/61342361236" target="_blank" rel="noopener" aria-label="Contact Technizen on WhatsApp">◉</a>
+
+<div class="popup" id="techPopup">
+ <div class="popup-box">
+  <div class="popup-logo">✦</div>
+  <div class="label">A website concept by</div>
+  <h2>Technizen Solutions</h2>
+  <p>This is a sample website concept designed and developed by Technizen Solutions. All rights to this sample website design and concept are reserved by Technizen Solutions.</p>
+  <p>Want a professional website for your business? Visit <a href="https://technizen.com.au/promo" target="_blank" rel="noopener" style="color:#159a9b;font-weight:800">technizen.com.au</a> or contact us on WhatsApp at <strong>+61 3 4236 1236</strong>.</p>
+  <a class="btn btn-primary" href="https://wa.me/61342361236" target="_blank" rel="noopener">CONTACT TECHNIZEN</a>
+  <button class="btn btn-light" onclick="closePopup()">CONTINUE TO WEBSITE</button>
+  <p style="font-size:10px;color:#879493;margin:12px 0 0">Sample website presentation · Technizen Solutions</p>
+ </div>
+</div>
+
+<script>
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+document.querySelectorAll(".navlinks a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
+</body>
+</html>
